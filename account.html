@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fifth Ave. Coffee Shop - Account</title>
+</head>
+<body>
+  <div class="logo-container">
+    <img src="logo.png" alt="Fifth Ave. Coffee Shop Logo" class="logo"/>
+  </div>
+  <nav>
+    <ul>
+      <li><a href = "default.html">Home</a></li>
+      <li><a href = "menu.html">Menu</a></li>
+      <li><a href = "cart.html">Cart</a></li>
+      <li><a class = "active" href = "account.html">Account</a></li>
+    </ul>
+  </nav>
+  <h1>Sign Up</h1>
+
+  <form id="my-form">
+    <label for="fname">First Name:</label>
+    <input type="text" id="fname" name="fname"><br><br>
+
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lname"><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email"><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Current Account:</h2>
+  <p id="name-output"></p>
+  <p id="email-output"></p>
+
+  <script src="account.js"></script>
+</body>
+</html>
